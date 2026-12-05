@@ -3,6 +3,8 @@
 [![CI](https://github.com/LukasMerzOrg/postfach-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/LukasMerzOrg/postfach-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+![Postfach: Claude to Postfach to your IMAP mailboxes](docs/assets/social-preview.png)
+
 Postfach is a self-hosted, remote [MCP](https://modelcontextprotocol.io) server that lets Claude (claude.ai web and mobile, Claude Desktop, Claude Code) search, read, triage and draft email in any IMAP mailbox, with optional sending over SMTP.
 
 *Postfach* is German for "mailbox".
