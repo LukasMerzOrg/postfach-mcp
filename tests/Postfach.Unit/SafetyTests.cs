@@ -303,9 +303,9 @@ public class UntrustedContentTests
             Injection,
             json.RootElement.GetProperty("untrusted_content").GetProperty("body").GetString()
         );
-        Assert.Empty(
-            StringsOutside(json.RootElement, "untrusted_content")
-                .Where(s => s.Contains(Injection, StringComparison.Ordinal))
+        Assert.DoesNotContain(
+            StringsOutside(json.RootElement, "untrusted_content"),
+            s => s.Contains(Injection, StringComparison.Ordinal)
         );
     }
 
@@ -335,9 +335,9 @@ public class UntrustedContentTests
         {
             using var json = JsonDocument.Parse(JsonSerializer.Serialize(value, ToolRunner.Json));
             Assert.Contains(Injection, json.RootElement.GetRawText());
-            Assert.Empty(
-                StringsOutside(json.RootElement, "untrusted_content")
-                    .Where(s => s.Contains(Injection, StringComparison.Ordinal))
+            Assert.DoesNotContain(
+                StringsOutside(json.RootElement, "untrusted_content"),
+                s => s.Contains(Injection, StringComparison.Ordinal)
             );
         }
     }
