@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16213a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#22b8cf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <style>
+      text { font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "Cascadia Code", "Consolas", "SFMono-Regular", monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent)"/>
+
+  <!-- envelope mark with shield -->
+  <g transform="translate(96 112)">
+    <rect x="0" y="0" width="148" height="104" rx="18" fill="#1e2a47" stroke="#33446b" stroke-width="2"/>
+    <path d="M10 14 74 62 138 14" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 92 56 56M136 92 92 56" fill="none" stroke="#3a4b75" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(112 64)">
+      <path d="M22 0 44 8v18c0 14-10 24-22 30C10 50 0 40 0 26V8z" fill="#25335a" stroke="url(#accent)" stroke-width="3"/>
+      <path d="M12 27l7 7 13-14" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <text x="96" y="340" font-size="104" font-weight="700" fill="#f3f6fc" letter-spacing="-2">Postfach</text>
+  <text x="100" y="398" font-size="32" fill="#aeb9d1">Self-hosted MCP server that lets Claude</text>
+  <text x="100" y="440" font-size="32" fill="#aeb9d1">read, triage and draft email over IMAP</text>
+
+  <!-- chips -->
+  <g font-size="20" font-weight="600">
+    <g transform="translate(100 500)">
+      <rect width="190" height="44" rx="22" fill="#1e2a47" stroke="#33446b"/>
+      <text x="95" y="29" text-anchor="middle" fill="#dbe3f3">OAuth 2.1 + PKCE</text>
+    </g>
+    <g transform="translate(304 500)">
+      <rect width="232" height="44" rx="22" fill="#1e2a47" stroke="#33446b"/>
+      <text x="116" y="29" text-anchor="middle" fill="#dbe3f3">Prompt-injection aware</text>
+    </g>
+    <g transform="translate(550 500)">
+      <rect width="104" height="44" rx="22" fill="#1e2a47" stroke="#33446b"/>
+      <text x="52" y="29" text-anchor="middle" fill="#dbe3f3">.NET 9</text>
+    </g>
+    <g transform="translate(668 500)">
+      <rect width="108" height="44" rx="22" fill="#1e2a47" stroke="#33446b"/>
+      <text x="54" y="29" text-anchor="middle" fill="#dbe3f3">Docker</text>
+    </g>
+  </g>
+
+  <!-- flow -->
+  <g transform="translate(860 120)">
+    <g>
+      <rect width="320" height="84" rx="16" fill="#1e2a47" stroke="#33446b" stroke-width="2"/>
+      <text x="28" y="38" font-size="24" font-weight="600" fill="#f3f6fc">Claude</text>
+      <text x="28" y="64" font-size="17" fill="#8e9bb8">claude.ai · Desktop · Code</text>
+    </g>
+    <g stroke="#5eead4" stroke-width="3" fill="none">
+      <path d="M160 92v52"/><path d="M150 132l10 12 10-12"/>
+    </g>
+    <text x="180" y="124" font-size="16" fill="#8e9bb8" class="mono">MCP · OAuth bearer</text>
+
+    <g transform="translate(0 152)">
+      <rect width="320" height="96" rx="16" fill="#25335a" stroke="url(#accent)" stroke-width="3"/>
+      <text x="28" y="42" font-size="26" font-weight="700" fill="#f3f6fc">Postfach</text>
+      <text x="28" y="72" font-size="17" fill="#aeb9d1">12 tools · confirm-token sending</text>
+    </g>
+    <g stroke="#5eead4" stroke-width="3" fill="none">
+      <path d="M160 256v52"/><path d="M150 296l10 12 10-12"/>
+    </g>
+    <text x="180" y="288" font-size="16" fill="#8e9bb8" class="mono">IMAP · SMTP</text>
+
+    <g transform="translate(0 316)">
+      <rect width="320" height="84" rx="16" fill="#1e2a47" stroke="#33446b" stroke-width="2"/>
+      <text x="28" y="38" font-size="24" font-weight="600" fill="#f3f6fc">Your mailboxes</text>
+      <text x="28" y="64" font-size="17" fill="#8e9bb8">Dovecot · Fastmail · Gmail · M365 · …</text>
+    </g>
+  </g>
+</svg>
