@@ -105,7 +105,8 @@ public class LocalBridgeTests
     {
         AccountDto Dto(string host) => new()
         {
-            Id = "bridge", Username = "me@proton.me",
+            Id = "bridge",
+            Username = "me@proton.me",
             Imap = new EndpointDto { Host = host, Port = 1143, Tls = "none" },
             Secret = new SecretDto { Password = "pw" },
         };
@@ -118,7 +119,10 @@ public class LocalBridgeTests
     {
         var dto = new AccountDto
         {
-            Id = "a", Username = "u@x.example", Imap = new EndpointDto { Host = "imap.x.example" }, Secret = new SecretDto { Password = "pw" },
+            Id = "a",
+            Username = "u@x.example",
+            Imap = new EndpointDto { Host = "imap.x.example" },
+            Secret = new SecretDto { Password = "pw" },
             Folders = new() { ["sent"] = "INBOX.Gesendet", ["trash"] = "INBOX.Müll" },
         };
         var account = AccountConfigLoader.BuildAccount(dto, null, _ => null, []);
@@ -144,9 +148,17 @@ public class AccountFormTests
     {
         var form = new AccountForm
         {
-            Id = "privat", Email = "me@example.ch", Username = "me@example.ch", ImapHost = "imap.example.ch", ImapPort = 993,
-            SmtpEnabled = true, SmtpHost = "smtp.example.ch", SmtpPort = 465, SmtpTls = "implicit",
-            Identities = "Me <me@example.ch>\nverein@example.ch", NewPassword = "app-pw",
+            Id = "privat",
+            Email = "me@example.ch",
+            Username = "me@example.ch",
+            ImapHost = "imap.example.ch",
+            ImapPort = 993,
+            SmtpEnabled = true,
+            SmtpHost = "smtp.example.ch",
+            SmtpPort = 465,
+            SmtpTls = "implicit",
+            Identities = "Me <me@example.ch>\nverein@example.ch",
+            NewPassword = "app-pw",
             Folders = new() { ["trash"] = "Deleted" },
         };
         var dto = form.ToDto(null, Protector);
@@ -193,7 +205,9 @@ public class PresetTests
         {
             var dto = new AccountDto
             {
-                Id = preset.Key, Provider = preset.Key, Username = "me@example.com",
+                Id = preset.Key,
+                Provider = preset.Key,
+                Username = "me@example.com",
                 Secret = preset.RequiresOAuth
                     ? new SecretDto { Oauth2 = new OAuthDto { ClientId = "cid", RefreshToken = "rt" } }
                     : new SecretDto { Password = "pw" },
